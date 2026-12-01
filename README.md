@@ -1,6 +1,6 @@
 # Nazia Nishat Tonni — Portfolio
 
-Static site (HTML5, CSS3, vanilla JS). No build step, backend or paid services. Fonts are self-hosted. Live at `https://tonninazianishat-lab.github.io/NaziaTonni/` (GitHub Pages, branch `main`, root).
+Static site (HTML5, CSS3, vanilla JS). No build step, backend or paid services. Fonts are self-hosted. Live at `https://naziatonni.github.io/NaziaTonni/` (GitHub Pages, branch `main`, root).
 
 ## Structure
 ```
@@ -25,4 +25,4 @@ Open `index.html` (pencil icon on GitHub). Yellow `[PLACEHOLDER: ...]` text mark
 ## Contact details
 Email, phone, location and LinkedIn are set in `index.html` (Contact section and the flip card). Search for `tonninazianishat@gmail.com` and `7404` to change them.
 
-If you rename the repository, also update `/NaziaTonni/` in `404.html` and the `tonninazianishat-lab.github.io/NaziaTonni/` URLs in `index.html`, `dissertation.html`, `sitemap.xml` and `robots.txt`.
+If you rename the repository, also update `/NaziaTonni/` in `404.html` and the `naziatonni.github.io/NaziaTonni/` URLs in `index.html`, `dissertation.html`, `sitemap.xml` and `robots.txt`.

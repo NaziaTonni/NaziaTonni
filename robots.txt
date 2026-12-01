@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tonninazianishat-lab.github.io/NaziaTonni/sitemap.xml
+Sitemap: https://naziatonni.github.io/NaziaTonni/sitemap.xml
