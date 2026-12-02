@@ -109,7 +109,9 @@ p{margin:0 0 1.1em} ul{margin:0 0 1.1em;padding-left:1.2em} li{margin-bottom:.4e
 @media (max-width:900px){
   .hero-grid{grid-template-columns:1fr}
   .portrait{max-width:20rem;order:-1;margin-bottom:1rem}
-  .chip--a{left:-.5rem}.chip--b{right:-.5rem}
+  .portrait{display:flex;flex-direction:column}
+  .portrait .chip{position:static;max-width:none;margin-top:.8rem;box-shadow:0 8px 20px -12px rgba(23,43,77,.3)}
+  .portrait-frame{order:0}
 }
 
 /* Marquee --------------------------------------------------------------- */
